@@ -1,0 +1,14 @@
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files (if any)
+.idea/
+*.iml
+.vscode/
+
+
+
